@@ -444,6 +444,12 @@
     "image": "https://i.ibb.co/qLRvPZJd/2a318b34680a.png"
   },
   {
+    "name": "Falconer",
+    "looktype": 1282,
+    "premium": true,
+    "image": "https://i.ibb.co/qLhPYKh3/c457ec3846ec.png"
+  },
+  {
     "name": "Fencer",
     "looktype": 1576,
     "premium": false,
