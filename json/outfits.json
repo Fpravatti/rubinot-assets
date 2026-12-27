@@ -1,5 +1,11 @@
 [
   {
+    "name": "Abyssal Archmage",
+    "looktype": 2516,
+    "premium": true,
+    "image": "https://i.ibb.co/dwq7V0Dp/f4ae2df6d5f0.png"
+  },
+  {
     "name": "Aerial Disciple",
     "looktype": 1936,
     "premium": true,
