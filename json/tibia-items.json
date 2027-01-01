@@ -37372,5 +37372,452 @@
     "resistances": {},
     "attributes": {},
     "imageFileName": "Ice-Rapier.gif"
+  },
+  {
+    "name": "Corrupted Moonsilver Sabatons",
+    "url": "https://www.tibiawiki.com.br/wiki/Corrupted_Moonsilver_Sabatons",
+    "slot": "Feet",
+    "vocation": "knights",
+    "level": 700,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": 5,
+      "defense": null,
+      "attack": null,
+      "weight": 18.2,
+      "imbueSlots": 1
+    },
+    "resistances": {
+      "physical": 7,
+      "energy": 5,
+      "holy": 4
+    },
+    "attributes": {
+      "speed": 20,
+      "sword_fighting": 2,
+      "axe_fighting": 2,
+      "club_fighting": 2
+    },
+    "imageFileName": "Corrupted-Moonsilver-Sabatons.gif"
+  },
+  {
+    "name": "Corrupted Moonsilver Scorchsteps",
+    "url": "https://www.tibiawiki.com.br/wiki/Corrupted_Moonsilver_Scorchsteps",
+    "slot": "Feet",
+    "vocation": "paladins",
+    "level": 700,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": 4,
+      "defense": null,
+      "attack": null,
+      "weight": 16.4,
+      "imbueSlots": 1
+    },
+    "resistances": {
+      "physical": 5,
+      "holy": 4
+    },
+    "attributes": {
+      "distance_fighting": 2,
+      "speed": 20
+    },
+    "imageFileName": "Corrupted-Moonsilver-Scorchsteps.gif"
+  },
+  {
+    "name": "Corrupted Moonsilver Footwraps",
+    "url": "https://www.tibiawiki.com.br/wiki/Corrupted_Moonsilver_Footwraps",
+    "slot": "Feet",
+    "vocation": "monks",
+    "level": 700,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": 3,
+      "defense": null,
+      "attack": null,
+      "weight": 15.7,
+      "imbueSlots": 1
+    },
+    "resistances": {
+      "physical": 4,
+      "holy": 4
+    },
+    "attributes": {
+      "fist_fighting": 4,
+      "speed": 20
+    },
+    "imageFileName": "Corrupted-Moonsilver-Footwraps.gif"
+  },
+  {
+    "name": "Corrupted Moonsilver Flamestrider",
+    "url": "https://www.tibiawiki.com.br/wiki/Corrupted_Moonsilver_Flamestrider",
+    "slot": "Legs",
+    "vocation": "sorcerers",
+    "level": 700,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": 12,
+      "defense": null,
+      "attack": null,
+      "weight": 35.2,
+      "imbueSlots": 0
+    },
+    "resistances": {
+      "ice": 9,
+      "holy": 4
+    },
+    "attributes": {
+      "magic_level": 4
+    },
+    "imageFileName": "Corrupted-Moonsilver-Flamestrider.gif"
+  },
+  {
+    "name": "Corrupted Moonsilver Ashstrider",
+    "url": "https://www.tibiawiki.com.br/wiki/Corrupted_Moonsilver_Ashstrider",
+    "slot": "Legs",
+    "vocation": "druids",
+    "level": 700,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": 12,
+      "defense": null,
+      "attack": null,
+      "weight": 35.8,
+      "imbueSlots": 0
+    },
+    "resistances": {
+      "earth": 9,
+      "holy": 4
+    },
+    "attributes": {
+      "magic_level": 4
+    },
+    "imageFileName": "Corrupted-Moonsilver-Ashstrider.gif"
+  },
+  {
+    "name": "Draining Ring of the Gullet",
+    "url": "https://www.tibiawiki.com.br/wiki/Draining_Ring_of_the_Gullet",
+    "slot": "Finger",
+    "vocation": "all",
+    "level": 300,
+    "charges": null,
+    "duration": "60 minutes",
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 0,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "life_leech": 10
+    },
+    "imageFileName": "Draining-Ring-of-the-Gullet.gif"
+  },
+  {
+    "name": "Siphoning Ring of the Gullet",
+    "url": "https://www.tibiawiki.com.br/wiki/Siphoning_Ring_of_the_Gullet",
+    "slot": "Finger",
+    "vocation": "all",
+    "level": 300,
+    "charges": null,
+    "duration": "60 minutes",
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 0,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "mana_leech": 5
+    },
+    "imageFileName": "Siphoning-Ring-of-the-Gullet.gif"
+  },
+  {
+    "name": "Rending Ring of the Gullet",
+    "url": "https://www.tibiawiki.com.br/wiki/Rending_Ring_of_the_Gullet",
+    "slot": "Finger",
+    "vocation": "all",
+    "level": 300,
+    "charges": null,
+    "duration": "60 minutes",
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 0,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "critical_hit_chance": 2,
+      "critical_extra_damage": 20
+    },
+    "imageFileName": "Rending-Ring-of-the-Gullet.gif"
+  },
+  {
+    "name": "Black Rat Quiver",
+    "url": "https://www.tibiawiki.com.br/wiki/Black_Rat_Quiver",
+    "slot": "Shield Hand",
+    "vocation": "paladins",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 17.5,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {},
+    "imageFileName": "Black-Rat-Quiver.gif"
+  },
+  {
+    "name": "Soil Rat Quiver",
+    "url": "https://www.tibiawiki.com.br/wiki/Soil_Rat_Quiver",
+    "slot": "Shield Hand",
+    "vocation": "paladins",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 17.5,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "ethereal_spear_damage": 4
+    },
+    "imageFileName": "Soil-Rat-Quiver.gif"
+  },
+  {
+    "name": "Verdant Rat Quiver",
+    "url": "https://www.tibiawiki.com.br/wiki/Verdant_Rat_Quiver",
+    "slot": "Shield Hand",
+    "vocation": "paladins",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 17.5,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "ethereal_spear_damage": 8
+    },
+    "imageFileName": "Verdant-Rat-Quiver.gif"
+  },
+  {
+    "name": "Dusk Rat Quiver",
+    "url": "https://www.tibiawiki.com.br/wiki/Dusk_Rat_Quiver",
+    "slot": "Shield Hand",
+    "vocation": "paladins",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 17.5,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "ethereal_spear_damage": 12
+    },
+    "imageFileName": "Dusk-Rat-Quiver.gif"
+  },
+  {
+    "name": "Pearl Rat Quiver",
+    "url": "https://www.tibiawiki.com.br/wiki/Pearl_Rat_Quiver",
+    "slot": "Shield Hand",
+    "vocation": "paladins",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 17.5,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {
+      "ethereal_spear_damage": 20
+    },
+    "imageFileName": "Pearl-Rat-Quiver.gif"
+  },
+  {
+    "name": "Ratguard",
+    "url": "https://www.tibiawiki.com.br/wiki/Ratguard",
+    "slot": "Shield Hand",
+    "vocation": "knights",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": 50,
+      "attack": null,
+      "weight": 62,
+      "imbueSlots": 1
+    },
+    "resistances": {
+      "physical": 3,
+      "death": 3
+    },
+    "attributes": {},
+    "imageFileName": "Ratguard.gif"
+  },
+  {
+    "name": "Verdant Ratbook",
+    "url": "https://www.tibiawiki.com.br/wiki/Verdant_Ratbook",
+    "slot": "Shield Hand",
+    "vocation": "druids",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": 30,
+      "attack": null,
+      "weight": 18,
+      "imbueSlots": 1
+    },
+    "resistances": {
+      "physical": 2
+    },
+    "attributes": {
+      "magic_level": 3,
+      "earth_magic_level": 1
+    },
+    "imageFileName": "Verdant-Ratbook.gif"
+  },
+  {
+    "name": "Arcane Ratbook",
+    "url": "https://www.tibiawiki.com.br/wiki/Arcane_Ratbook",
+    "slot": "Shield Hand",
+    "vocation": "sorcerers",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": 30,
+      "attack": null,
+      "weight": 18,
+      "imbueSlots": 1
+    },
+    "resistances": {
+      "physical": 2
+    },
+    "attributes": {
+      "magic_level": 3,
+      "death_magic_level": 1
+    },
+    "imageFileName": "Arcane-Ratbook.gif"
+  },
+  {
+    "name": "Warding Ring of the Gullet",
+    "url": "https://www.tibiawiki.com.br/wiki/Warding_Ring_of_the_Gullet",
+    "slot": "Finger",
+    "vocation": "all",
+    "level": 300,
+    "charges": null,
+    "duration": "60 minutes",
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 0,
+      "imbueSlots": 0
+    },
+    "resistances": {
+      "physical": 5,
+      "fire": 5,
+      "earth": 5,
+      "energy": 5,
+      "ice": 5,
+      "holy": 5,
+      "death": 5
+    },
+    "attributes": {},
+    "imageFileName": "Warding-Ring-of-the-Gullet.gif"
+  },
+  {
+    "name": "Piece of Ratwear",
+    "url": "https://www.tibiawiki.com.br/wiki/Piece_of_Ratwear",
+    "slot": "Head",
+    "vocation": "all",
+    "level": 0,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 6.66,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {},
+    "imageFileName": "Piece-of-Ratwear.gif"
+  },
+  {
+    "name": "Rodent Quiver",
+    "url": "https://www.tibiawiki.com.br/wiki/Rodent_Quiver",
+    "slot": "Shield Hand",
+    "vocation": "paladins",
+    "level": 0,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": null,
+      "attack": null,
+      "weight": 18.5,
+      "imbueSlots": 0
+    },
+    "resistances": {},
+    "attributes": {},
+    "imageFileName": "Rodent-Quiver.gif"
+  },
+  {
+    "name": "Rat Claws",
+    "url": "https://www.tibiawiki.com.br/wiki/Rat_Claws",
+    "slot": "Both Hands",
+    "vocation": "monks",
+    "level": 150,
+    "charges": null,
+    "duration": null,
+    "stats": {
+      "armor": null,
+      "defense": 16,
+      "attack": 40,
+      "weight": 64,
+      "imbueSlots": 2
+    },
+    "resistances": {},
+    "attributes": {},
+    "imageFileName": "Rat-Claws.gif"
   }
 ]

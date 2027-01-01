@@ -622,6 +622,79 @@
     "damageDealt": []
   },
   {
+    "name": "Albino Dragon",
+    "url": "https://www.tibiawiki.com.br/wiki/Albino_Dragon",
+    "types": [
+      "Dragões"
+    ],
+    "stats": {
+      "hitpoints": 5000,
+      "experience": 2250,
+      "experienceWithBonus": 3375,
+      "bestiaryDifficulty": "Médio",
+      "bestiaryKillsToUnlock": 1000,
+      "occurrence": "Very rare",
+      "speed": 105,
+      "charms": 50,
+      "armor": 35,
+      "mitigation": 2.09
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Albino-Dragon.gif",
+    "imageFileName": "Albino-Dragon.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 20,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 0,
+        "label": "Imune a Fogo",
+        "status": "immune"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 80,
+        "label": "Forte a Energia",
+        "status": "strong"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 110,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 394
+      },
+      {
+        "element": "fire",
+        "amount": 268
+      }
+    ]
+  },
+  {
     "name": "Amazon",
     "url": "https://www.tibiawiki.com.br/wiki/Amazon",
     "types": [
@@ -8446,6 +8519,68 @@
     ]
   },
   {
+    "name": "Cinder Cocoon",
+    "url": "https://www.tibiawiki.com.br/wiki/Cinder_Cocoon",
+    "types": [],
+    "stats": {
+      "hitpoints": 1000,
+      "experience": 0,
+      "experienceWithBonus": 0,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Cinder-Cocoon.gif",
+    "imageFileName": "Cinder-Cocoon.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
     "name": "Cinder Wyrmling",
     "url": "https://www.tibiawiki.com.br/wiki/Cinder_Wyrmling",
     "types": [
@@ -9360,6 +9495,79 @@
       {
         "element": "physical",
         "amount": 20
+      }
+    ]
+  },
+  {
+    "name": "Corrupted Ghost",
+    "url": "https://www.tibiawiki.com.br/wiki/Corrupted_Ghost",
+    "types": [
+      "Mortos-Vivos"
+    ],
+    "stats": {
+      "hitpoints": 30,
+      "experience": 29,
+      "experienceWithBonus": 43,
+      "bestiaryDifficulty": "Trivial",
+      "bestiaryKillsToUnlock": 250,
+      "occurrence": "Incomum",
+      "speed": 58,
+      "charms": 5,
+      "armor": 0,
+      "mitigation": 0.04
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Corrupted-Ghost.gif",
+    "imageFileName": "Corrupted-Ghost.gif",
+    "elements": {
+      "physical": {
+        "percent": 95,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 95,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 110,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 90,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 105,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 10
+      },
+      {
+        "element": "death",
+        "amount": 2
       }
     ]
   },
@@ -10439,16 +10647,16 @@
       "Undead"
     ],
     "stats": {
-      "hitpoints": null,
+      "hitpoints": 27000,
       "experience": 23000,
       "experienceWithBonus": 34500,
       "bestiaryDifficulty": "Desafiador",
-      "bestiaryKillsToUnlock": null,
-      "occurrence": null,
-      "speed": null,
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 260,
       "charms": 100,
-      "armor": null,
-      "mitigation": null
+      "armor": 100,
+      "mitigation": 6.6
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/creepy_crawler.gif",
     "imageFileName": "Creepy-Crawler.gif",
@@ -10731,12 +10939,12 @@
       "experience": 20500,
       "experienceWithBonus": 30750,
       "bestiaryDifficulty": "Desafiador",
-      "bestiaryKillsToUnlock": null,
-      "occurrence": null,
-      "speed": null,
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 240,
       "charms": 100,
-      "armor": null,
-      "mitigation": null
+      "armor": 100,
+      "mitigation": 5.36
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/crypt_construct.gif",
     "imageFileName": "Crypt-Construct.gif",
@@ -10873,16 +11081,16 @@
       "Undead"
     ],
     "stats": {
-      "hitpoints": null,
+      "hitpoints": 30000,
       "experience": 22500,
       "experienceWithBonus": 33750,
       "bestiaryDifficulty": "Desafiador",
-      "bestiaryKillsToUnlock": null,
-      "occurrence": null,
-      "speed": null,
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 240,
       "charms": 100,
-      "armor": null,
-      "mitigation": null
+      "armor": 140,
+      "mitigation": 4.39
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/crypt_fiend.gif",
     "imageFileName": "Crypt-Fiend.gif",
@@ -10955,11 +11163,11 @@
       "experienceWithBonus": 16500,
       "bestiaryDifficulty": "Difícil",
       "bestiaryKillsToUnlock": 2500,
-      "occurrence": null,
-      "speed": null,
+      "occurrence": "Comum",
+      "speed": 180,
       "charms": 50,
-      "armor": null,
-      "mitigation": null
+      "armor": 105,
+      "mitigation": 4.87
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/crypt_mage.gif",
     "imageFileName": "Crypt-Mage.gif",
@@ -12178,11 +12386,11 @@
       "experienceWithBonus": 15000,
       "bestiaryDifficulty": "Difícil",
       "bestiaryKillsToUnlock": 2500,
-      "occurrence": null,
-      "speed": null,
+      "occurrence": "Comum",
+      "speed": 200,
       "charms": 50,
-      "armor": null,
-      "mitigation": null
+      "armor": 95,
+      "mitigation": 5.12
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/cyclursus.gif",
     "imageFileName": "Cyclursus.gif",
@@ -20672,6 +20880,68 @@
     "damageDealt": []
   },
   {
+    "name": "Flickering Spirit Elemental",
+    "url": "https://www.tibiawiki.com.br/wiki/Flickering_Spirit_Elemental",
+    "types": [],
+    "stats": {
+      "hitpoints": 600,
+      "experience": 450,
+      "experienceWithBonus": 675,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Flickering-Spirit-Elemental.gif",
+    "imageFileName": "Flickering-Spirit-Elemental.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 0,
+        "label": "Imune a Fogo",
+        "status": "immune"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 0,
+        "label": "Imune a Gelo",
+        "status": "immune"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
     "name": "Flimsy Lost Soul",
     "url": "https://www.tibiawiki.com.br/wiki/Flimsy_Lost_Soul",
     "types": [
@@ -22623,6 +22893,68 @@
     ]
   },
   {
+    "name": "Ghost of a Planegazer",
+    "url": "https://www.tibiawiki.com.br/wiki/Ghost_of_a_Planegazer",
+    "types": [],
+    "stats": {
+      "hitpoints": 1450,
+      "experience": 1100,
+      "experienceWithBonus": 1650,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Ghost-of-a-Planegazer.gif",
+    "imageFileName": "Ghost-of-a-Planegazer.gif",
+    "elements": {
+      "physical": {
+        "percent": 0,
+        "label": "Imune a Físico",
+        "status": "immune"
+      },
+      "earth": {
+        "percent": 0,
+        "label": "Imune a Terra",
+        "status": "immune"
+      },
+      "fire": {
+        "percent": 10,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 0,
+        "label": "Imune a Morte",
+        "status": "immune"
+      },
+      "energy": {
+        "percent": 0,
+        "label": "Imune a Energia",
+        "status": "immune"
+      },
+      "holy": {
+        "percent": 0,
+        "label": "Imune a Sagrado",
+        "status": "immune"
+      },
+      "ice": {
+        "percent": 0,
+        "label": "Imune a Gelo",
+        "status": "immune"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
     "name": "Ghost Wolf",
     "url": "https://www.tibiawiki.com.br/wiki/Ghost_Wolf",
     "types": [
@@ -22838,6 +23170,83 @@
       {
         "element": "earth",
         "amount": 2
+      }
+    ]
+  },
+  {
+    "name": "Giant Rat",
+    "url": "https://www.tibiawiki.com.br/wiki/Giant_Rat",
+    "types": [
+      "Mamíferos"
+    ],
+    "stats": {
+      "hitpoints": 3000,
+      "experience": 2700,
+      "experienceWithBonus": 4050,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 125,
+      "charms": 50,
+      "armor": 30,
+      "mitigation": 1.65
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Giant-Rat.gif",
+    "imageFileName": "Giant-Rat.gif",
+    "elements": {
+      "physical": {
+        "percent": 110,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 110,
+        "label": "Fraco a Terra",
+        "status": "weak"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 75,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 75,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 75,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 312
+      },
+      {
+        "element": "death",
+        "amount": 191
+      },
+      {
+        "element": "energy",
+        "amount": 55
       }
     ]
   },
@@ -24846,6 +25255,271 @@
     ]
   },
   {
+    "name": "Greater Greed",
+    "url": "https://www.tibiawiki.com.br/wiki/Greater_Greed",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 5500,
+      "experience": 6250,
+      "experienceWithBonus": 9375,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 160,
+      "charms": 50,
+      "armor": 40,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Greater-Greed.gif",
+    "imageFileName": "Greater-Greed.gif",
+    "elements": {
+      "physical": {
+        "percent": 105,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 75,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 75,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 110,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 115,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 65,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 110,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
+    "name": "Greed Elemental",
+    "url": "https://www.tibiawiki.com.br/wiki/Greed_Elemental",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 4250,
+      "experience": 3750,
+      "experienceWithBonus": 5625,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 175,
+      "charms": 50,
+      "armor": 50,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Greed-Elemental.gif",
+    "imageFileName": "Greed-Elemental.gif",
+    "elements": {
+      "physical": {
+        "percent": 105,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 75,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 75,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 110,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 115,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 65,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 110,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
+    "name": "Greedcarrier Rat",
+    "url": "https://www.tibiawiki.com.br/wiki/Greedcarrier_Rat",
+    "types": [
+      "Mamíferos"
+    ],
+    "stats": {
+      "hitpoints": 3300,
+      "experience": 3300,
+      "experienceWithBonus": 4950,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 130,
+      "charms": 50,
+      "armor": 35,
+      "mitigation": 1.56
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Greedcarrier-Rat.gif",
+    "imageFileName": "Greedcarrier-Rat.gif",
+    "elements": {
+      "physical": {
+        "percent": 110,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 110,
+        "label": "Fraco a Terra",
+        "status": "weak"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 75,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 75,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 75,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "energy",
+        "amount": 554
+      },
+      {
+        "element": "death",
+        "amount": 64
+      }
+    ]
+  },
+  {
+    "name": "Greedweaver",
+    "url": "https://www.tibiawiki.com.br/wiki/Greedweaver",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 4500,
+      "experience": 4500,
+      "experienceWithBonus": 6750,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 185,
+      "charms": 50,
+      "armor": 50,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Greedweaver.gif",
+    "imageFileName": "Greedweaver.gif",
+    "elements": {
+      "physical": {
+        "percent": 105,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 75,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 75,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 110,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 110,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 65,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 115,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
     "name": "Green Djinn",
     "url": "https://www.tibiawiki.com.br/wiki/Green_Djinn",
     "types": [
@@ -25647,12 +26321,12 @@
       "experience": 19500,
       "experienceWithBonus": 29250,
       "bestiaryDifficulty": "Desafiador",
-      "bestiaryKillsToUnlock": null,
-      "occurrence": null,
-      "speed": null,
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 240,
       "charms": 100,
-      "armor": null,
-      "mitigation": null
+      "armor": 90,
+      "mitigation": 4.87
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/haunted_hunter.gif",
     "imageFileName": "Haunted-Hunter.gif",
@@ -26855,6 +27529,70 @@
         "amount": 261
       }
     ]
+  },
+  {
+    "name": "Hoarder Rat",
+    "url": "https://www.tibiawiki.com.br/wiki/Hoarder_Rat",
+    "types": [
+      "Mamíferos"
+    ],
+    "stats": {
+      "hitpoints": 4000,
+      "experience": 4400,
+      "experienceWithBonus": 6600,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 115,
+      "charms": 50,
+      "armor": 35,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Hoarder-Rat.gif",
+    "imageFileName": "Hoarder-Rat.gif",
+    "elements": {
+      "physical": {
+        "percent": 110,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 110,
+        "label": "Fraco a Terra",
+        "status": "weak"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 75,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 75,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 75,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
   },
   {
     "name": "Honey Elemental",
@@ -28850,6 +29588,298 @@
     ]
   },
   {
+    "name": "Infernoid Blob",
+    "url": "https://www.tibiawiki.com.br/wiki/Infernoid_Blob",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 85,
+      "experience": 100,
+      "experienceWithBonus": 150,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 85,
+      "charms": 15,
+      "armor": 2,
+      "mitigation": 0.12
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Infernoid-Blob.gif",
+    "imageFileName": "Infernoid-Blob.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 70,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 110,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 115,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 29
+      },
+      {
+        "element": "fire",
+        "amount": 6
+      }
+    ]
+  },
+  {
+    "name": "Infernoid Hound",
+    "url": "https://www.tibiawiki.com.br/wiki/Infernoid_Hound",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 86,
+      "experience": 102,
+      "experienceWithBonus": 153,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 95,
+      "charms": 15,
+      "armor": 3,
+      "mitigation": 0.12
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Infernoid-Hound.gif",
+    "imageFileName": "Infernoid-Hound.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 95,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 85,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 95,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 105,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 110,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 110,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 27
+      },
+      {
+        "element": "fire",
+        "amount": 6
+      }
+    ]
+  },
+  {
+    "name": "Infernoid Soul",
+    "url": "https://www.tibiawiki.com.br/wiki/Infernoid_Soul",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 95,
+      "experience": 115,
+      "experienceWithBonus": 172,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 92,
+      "charms": 15,
+      "armor": 2,
+      "mitigation": 0.12
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Infernoid-Soul.gif",
+    "imageFileName": "Infernoid-Soul.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 70,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 95,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 110,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 115,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 23
+      },
+      {
+        "element": "fire",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "name": "Infernoid Spiritual",
+    "url": "https://www.tibiawiki.com.br/wiki/Infernoid_Spiritual",
+    "types": [
+      "Elementais"
+    ],
+    "stats": {
+      "hitpoints": 102,
+      "experience": 120,
+      "experienceWithBonus": 180,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 92,
+      "charms": 15,
+      "armor": 3,
+      "mitigation": 0.2
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Infernoid-Spiritual.gif",
+    "imageFileName": "Infernoid-Spiritual.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 70,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 95,
+        "label": "Forte a Morte",
+        "status": "strong"
+      },
+      "energy": {
+        "percent": 110,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 110,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 29
+      },
+      {
+        "element": "fire",
+        "amount": 13
+      }
+    ]
+  },
+  {
     "name": "Ink Blob",
     "url": "https://www.tibiawiki.com.br/wiki/Ink_Blob",
     "types": [
@@ -29899,6 +30929,68 @@
         "amount": 1373
       }
     ]
+  },
+  {
+    "name": "Jungle Maw",
+    "url": "https://www.tibiawiki.com.br/wiki/Jungle_Maw",
+    "types": [],
+    "stats": {
+      "hitpoints": 0,
+      "experience": 0,
+      "experienceWithBonus": 0,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Jungle-Maw.gif",
+    "imageFileName": "Jungle-Maw.gif",
+    "elements": {
+      "physical": {
+        "percent": 0,
+        "label": "Imune a Físico",
+        "status": "immune"
+      },
+      "earth": {
+        "percent": 0,
+        "label": "Imune a Terra",
+        "status": "immune"
+      },
+      "fire": {
+        "percent": 0,
+        "label": "Imune a Fogo",
+        "status": "immune"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 0,
+        "label": "Imune a Energia",
+        "status": "immune"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
   },
   {
     "name": "Jungle Moa",
@@ -32024,6 +33116,152 @@
     ]
   },
   {
+    "name": "Lizard Executioner",
+    "url": "https://www.tibiawiki.com.br/wiki/Lizard_Executioner",
+    "types": [
+      "Répteis"
+    ],
+    "stats": {
+      "hitpoints": 74,
+      "experience": 90,
+      "experienceWithBonus": 135,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 82,
+      "charms": 15,
+      "armor": 3,
+      "mitigation": 0.16
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Lizard-Executioner.gif",
+    "imageFileName": "Lizard-Executioner.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 80,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 110,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 110,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 25
+      },
+      {
+        "element": "earth",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "name": "Lizard Henchman",
+    "url": "https://www.tibiawiki.com.br/wiki/Lizard_Henchman",
+    "types": [
+      "Répteis"
+    ],
+    "stats": {
+      "hitpoints": 58,
+      "experience": 70,
+      "experienceWithBonus": 105,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 76,
+      "charms": 15,
+      "armor": 2,
+      "mitigation": 0.12
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Lizard-Henchman.gif",
+    "imageFileName": "Lizard-Henchman.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 85,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 115,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 80,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 15
+      },
+      {
+        "element": "earth",
+        "amount": 7
+      }
+    ]
+  },
+  {
     "name": "Lizard High Guard",
     "url": "https://www.tibiawiki.com.br/wiki/Lizard_High_Guard",
     "types": [
@@ -32162,6 +33400,75 @@
       {
         "element": "physical",
         "amount": 160
+      }
+    ]
+  },
+  {
+    "name": "Lizard Magician",
+    "url": "https://www.tibiawiki.com.br/wiki/Lizard_Magician",
+    "types": [
+      "Répteis"
+    ],
+    "stats": {
+      "hitpoints": 62,
+      "experience": 75,
+      "experienceWithBonus": 112,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 80,
+      "charms": 15,
+      "armor": 1,
+      "mitigation": 0.16
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Lizard-Magician.gif",
+    "imageFileName": "Lizard-Magician.gif",
+    "elements": {
+      "physical": {
+        "percent": 110,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 80,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 105,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 105,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 95,
+        "label": "Forte a Energia",
+        "status": "strong"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 105,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "earth",
+        "amount": 15
       }
     ]
   },
@@ -32446,6 +33753,79 @@
       {
         "element": "earth",
         "amount": 40
+      }
+    ]
+  },
+  {
+    "name": "Lizard Swordmaster",
+    "url": "https://www.tibiawiki.com.br/wiki/Lizard_Swordmaster",
+    "types": [
+      "Répteis"
+    ],
+    "stats": {
+      "hitpoints": 68,
+      "experience": 80,
+      "experienceWithBonus": 120,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 76,
+      "charms": 15,
+      "armor": 3,
+      "mitigation": 0.12
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Lizard-Swordmaster.gif",
+    "imageFileName": "Lizard-Swordmaster.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 80,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 110,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 24
+      },
+      {
+        "element": "earth",
+        "amount": 4
       }
     ]
   },
@@ -36836,6 +38216,68 @@
     ]
   },
   {
+    "name": "Moonsilver Custodian",
+    "url": "https://www.tibiawiki.com.br/wiki/Moonsilver_Custodian",
+    "types": [],
+    "stats": {
+      "hitpoints": 23300,
+      "experience": 0,
+      "experienceWithBonus": 0,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Moonsilver-Custodian.gif",
+    "imageFileName": "Moonsilver-Custodian.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
     "name": "Moonspawn Blightspitter",
     "url": "https://www.tibiawiki.com.br/wiki/Moonspawn_Blightspitter",
     "types": [
@@ -36847,7 +38289,7 @@
       "experienceWithBonus": 10005,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 168,
       "charms": 25,
       "armor": 80,
@@ -36975,7 +38417,7 @@
       "experienceWithBonus": 10980,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 162,
       "charms": 25,
       "armor": 75,
@@ -37039,9 +38481,9 @@
       "experienceWithBonus": 7005,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 120,
-      "charms": null,
+      "charms": 25,
       "armor": 47,
       "mitigation": 2.09
     },
@@ -37099,8 +38541,8 @@
     ],
     "stats": {
       "hitpoints": 16500,
-      "experience": null,
-      "experienceWithBonus": null,
+      "experience": 0,
+      "experienceWithBonus": 0,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
       "occurrence": null,
@@ -37167,9 +38609,9 @@
       "experienceWithBonus": 7380,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 125,
-      "charms": null,
+      "charms": 25,
       "armor": 45,
       "mitigation": 2.44
     },
@@ -38213,6 +39655,68 @@
         "amount": 292
       }
     ]
+  },
+  {
+    "name": "Mystic Jaguar",
+    "url": "https://www.tibiawiki.com.br/wiki/Mystic_Jaguar",
+    "types": [],
+    "stats": {
+      "hitpoints": 0,
+      "experience": 0,
+      "experienceWithBonus": 0,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Mystic-Jaguar.gif",
+    "imageFileName": "Mystic-Jaguar.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
   },
   {
     "name": "Naga Archer",
@@ -40196,6 +41700,468 @@
     "damageDealt": []
   },
   {
+    "name": "Omega Bastion",
+    "url": "https://www.tibiawiki.com.br/wiki/Omega_Bastion",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 10600,
+      "experience": 8400,
+      "experienceWithBonus": 12600,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 170,
+      "charms": 50,
+      "armor": 106,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Omega-Bastion.gif",
+    "imageFileName": "Omega-Bastion.gif",
+    "elements": {
+      "physical": {
+        "percent": 95,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 96,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 92,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 110,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 109,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 108,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 105,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 566
+      },
+      {
+        "element": "fire",
+        "amount": 342
+      },
+      {
+        "element": "earth",
+        "amount": 255
+      }
+    ]
+  },
+  {
+    "name": "Omega Battler",
+    "url": "https://www.tibiawiki.com.br/wiki/Omega_Battler",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 11200,
+      "experience": 9000,
+      "experienceWithBonus": 13500,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 195,
+      "charms": 50,
+      "armor": 110,
+      "mitigation": 3.45
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Omega-Battler.gif",
+    "imageFileName": "Omega-Battler.gif",
+    "elements": {
+      "physical": {
+        "percent": 97,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 90,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 82,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 104,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 108,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 114,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 107,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 1095
+      },
+      {
+        "element": "death",
+        "amount": 499
+      },
+      {
+        "element": "fire",
+        "amount": 466
+      }
+    ]
+  },
+  {
+    "name": "Omega Bulwark",
+    "url": "https://www.tibiawiki.com.br/wiki/Omega_Bulwark",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 11400,
+      "experience": 8600,
+      "experienceWithBonus": 12900,
+      "bestiaryDifficulty": "Difícil",
+      "bestiaryKillsToUnlock": 2500,
+      "occurrence": "Comum",
+      "speed": 170,
+      "charms": 50,
+      "armor": 108,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Omega-Bulwark.gif",
+    "imageFileName": "Omega-Bulwark.gif",
+    "elements": {
+      "physical": {
+        "percent": 95,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 96,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 92,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 112,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 104,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 106,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 106,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 1238
+      },
+      {
+        "element": "fire",
+        "amount": 621
+      },
+      {
+        "element": "earth",
+        "amount": 344
+      }
+    ]
+  },
+  {
+    "name": "Omega Cinderflayer",
+    "url": "https://www.tibiawiki.com.br/wiki/Omega_Cinderflayer",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 31400,
+      "experience": 38500,
+      "experienceWithBonus": 57750,
+      "bestiaryDifficulty": "Desafiador",
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 178,
+      "charms": 100,
+      "armor": 115,
+      "mitigation": 4.49
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Omega-Cinderflayer.gif",
+    "imageFileName": "Omega-Cinderflayer.gif",
+    "elements": {
+      "physical": {
+        "percent": 94,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 96,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 92,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 110,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 109,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 108,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 105,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "earth",
+        "amount": 1244
+      },
+      {
+        "element": "physical",
+        "amount": 1203
+      },
+      {
+        "element": "fire",
+        "amount": 999
+      }
+    ]
+  },
+  {
+    "name": "Omega Moonbreaker",
+    "url": "https://www.tibiawiki.com.br/wiki/Omega_Moonbreaker",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 33800,
+      "experience": 41000,
+      "experienceWithBonus": 61500,
+      "bestiaryDifficulty": "Desafiador",
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 182,
+      "charms": 100,
+      "armor": 120,
+      "mitigation": 4.68
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Omega-Moonbreaker.gif",
+    "imageFileName": "Omega-Moonbreaker.gif",
+    "elements": {
+      "physical": {
+        "percent": 92,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 96,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 92,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 112,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 104,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 106,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 106,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 2926
+      },
+      {
+        "element": "fire",
+        "amount": 1355
+      },
+      {
+        "element": "earth",
+        "amount": 1250
+      }
+    ]
+  },
+  {
+    "name": "Omega Rampart",
+    "url": "https://www.tibiawiki.com.br/wiki/Omega_Rampart",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 34500,
+      "experience": 42500,
+      "experienceWithBonus": 63750,
+      "bestiaryDifficulty": "Desafiador",
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 202,
+      "charms": 100,
+      "armor": 107,
+      "mitigation": 4.78
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Omega-Rampart.gif",
+    "imageFileName": "Omega-Rampart.gif",
+    "elements": {
+      "physical": {
+        "percent": 94,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 92,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 82,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 104,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 108,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 114,
+        "label": "Fraco a Sagrado",
+        "status": "weak"
+      },
+      "ice": {
+        "percent": 107,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 2439
+      },
+      {
+        "element": "fire",
+        "amount": 1756
+      },
+      {
+        "element": "death",
+        "amount": 688
+      }
+    ]
+  },
+  {
     "name": "Omnivora",
     "url": "https://www.tibiawiki.com.br/wiki/Omnivora",
     "types": [
@@ -41863,9 +43829,9 @@
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
       "occurrence": null,
-      "speed": null,
+      "speed": 0,
       "charms": null,
-      "armor": null,
+      "armor": 0,
       "mitigation": null
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/overcharged_energy_element.gif",
@@ -42966,6 +44932,79 @@
     ]
   },
   {
+    "name": "Pirate Cook",
+    "url": "https://www.tibiawiki.com.br/wiki/Pirate_Cook",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 90,
+      "experience": 105,
+      "experienceWithBonus": 157,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 70,
+      "charms": 15,
+      "armor": 0,
+      "mitigation": 0.2
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Pirate-Cook.gif",
+    "imageFileName": "Pirate-Cook.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 105,
+        "label": "Fraco a Terra",
+        "status": "weak"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 105,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 95,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 30
+      },
+      {
+        "element": "ice",
+        "amount": 4
+      }
+    ]
+  },
+  {
     "name": "Pirate Corsair",
     "url": "https://www.tibiawiki.com.br/wiki/Pirate_Corsair",
     "types": [
@@ -43189,6 +45228,75 @@
     ]
   },
   {
+    "name": "Pirate Gunner",
+    "url": "https://www.tibiawiki.com.br/wiki/Pirate_Gunner",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 68,
+      "experience": 80,
+      "experienceWithBonus": 120,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 75,
+      "charms": 15,
+      "armor": 2,
+      "mitigation": 0.12
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Pirate-Gunner.gif",
+    "imageFileName": "Pirate-Gunner.gif",
+    "elements": {
+      "physical": {
+        "percent": 105,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 95,
+        "label": "Forte a Terra",
+        "status": "strong"
+      },
+      "fire": {
+        "percent": 95,
+        "label": "Forte a Fogo",
+        "status": "strong"
+      },
+      "death": {
+        "percent": 105,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 105,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 105,
+        "label": "Fraco a Gelo",
+        "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 17
+      }
+    ]
+  },
+  {
     "name": "Pirate Marauder",
     "url": "https://www.tibiawiki.com.br/wiki/Pirate_Marauder",
     "types": [
@@ -43254,6 +45362,152 @@
       {
         "element": "physical",
         "amount": 115
+      }
+    ]
+  },
+  {
+    "name": "Pirate Navigator",
+    "url": "https://www.tibiawiki.com.br/wiki/Pirate_Navigator",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 64,
+      "experience": 75,
+      "experienceWithBonus": 112,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 77,
+      "charms": 15,
+      "armor": 2,
+      "mitigation": 0.08
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Pirate-Navigator.gif",
+    "imageFileName": "Pirate-Navigator.gif",
+    "elements": {
+      "physical": {
+        "percent": 110,
+        "label": "Fraco a Físico",
+        "status": "weak"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 110,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 105,
+        "label": "Fraco a Morte",
+        "status": "weak"
+      },
+      "energy": {
+        "percent": 105,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 95,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 23
+      },
+      {
+        "element": "ice",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "name": "Pirate Quartermaster",
+    "url": "https://www.tibiawiki.com.br/wiki/Pirate_Quartermaster",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 80,
+      "experience": 95,
+      "experienceWithBonus": 142,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Comum",
+      "speed": 85,
+      "charms": 15,
+      "armor": 3,
+      "mitigation": 0.2
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Pirate-Quartermaster.gif",
+    "imageFileName": "Pirate-Quartermaster.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 105,
+        "label": "Fraco a Terra",
+        "status": "weak"
+      },
+      "fire": {
+        "percent": 105,
+        "label": "Fraco a Fogo",
+        "status": "weak"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 105,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 95,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 95,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 29
+      },
+      {
+        "element": "ice",
+        "amount": 7
       }
     ]
   },
@@ -44102,6 +46356,68 @@
         "amount": 119
       }
     ]
+  },
+  {
+    "name": "Psychic Spirit Elemental",
+    "url": "https://www.tibiawiki.com.br/wiki/Psychic_Spirit_Elemental",
+    "types": [],
+    "stats": {
+      "hitpoints": 1400,
+      "experience": 1300,
+      "experienceWithBonus": 1950,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Psychic-Spirit-Elemental.gif",
+    "imageFileName": "Psychic-Spirit-Elemental.gif",
+    "elements": {
+      "physical": {
+        "percent": 100,
+        "label": "Neutro a Físico",
+        "status": "neutral"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 0,
+        "label": "Imune a Fogo",
+        "status": "immune"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 100,
+        "label": "Neutro a Energia",
+        "status": "neutral"
+      },
+      "holy": {
+        "percent": 100,
+        "label": "Neutro a Sagrado",
+        "status": "neutral"
+      },
+      "ice": {
+        "percent": 100,
+        "label": "Neutro a Gelo",
+        "status": "neutral"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
   },
   {
     "name": "Putrid Mummy",
@@ -45290,7 +47606,7 @@
       "experienceWithBonus": 38250,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 150,
       "charms": 100,
       "armor": 95,
@@ -45354,7 +47670,7 @@
       "experienceWithBonus": 37800,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 215,
       "charms": 100,
       "armor": 110,
@@ -45418,7 +47734,7 @@
       "experienceWithBonus": 40500,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 240,
       "charms": 100,
       "armor": 108,
@@ -45482,7 +47798,7 @@
       "experienceWithBonus": 40200,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 220,
       "charms": 100,
       "armor": 125,
@@ -45546,7 +47862,7 @@
       "experienceWithBonus": 41250,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 220,
       "charms": 100,
       "armor": 130,
@@ -45610,7 +47926,7 @@
       "experienceWithBonus": 39000,
       "bestiaryDifficulty": "Médio",
       "bestiaryKillsToUnlock": 1000,
-      "occurrence": null,
+      "occurrence": "Comum",
       "speed": 220,
       "charms": 100,
       "armor": 110,
@@ -45653,6 +47969,68 @@
         "percent": 105,
         "label": "Fraco a Gelo",
         "status": "weak"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": []
+  },
+  {
+    "name": "Radicular Totem",
+    "url": "https://www.tibiawiki.com.br/wiki/Radicular_Totem",
+    "types": [],
+    "stats": {
+      "hitpoints": 50000,
+      "experience": 0,
+      "experienceWithBonus": 0,
+      "bestiaryDifficulty": null,
+      "bestiaryKillsToUnlock": null,
+      "occurrence": null,
+      "speed": 0,
+      "charms": null,
+      "armor": 0,
+      "mitigation": null
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Radicular-Totem.gif",
+    "imageFileName": "Radicular-Totem.gif",
+    "elements": {
+      "physical": {
+        "percent": 0,
+        "label": "Imune a Físico",
+        "status": "immune"
+      },
+      "earth": {
+        "percent": 0,
+        "label": "Imune a Terra",
+        "status": "immune"
+      },
+      "fire": {
+        "percent": 0,
+        "label": "Imune a Fogo",
+        "status": "immune"
+      },
+      "death": {
+        "percent": 0,
+        "label": "Imune a Morte",
+        "status": "immune"
+      },
+      "energy": {
+        "percent": 0,
+        "label": "Imune a Energia",
+        "status": "immune"
+      },
+      "holy": {
+        "percent": 0,
+        "label": "Imune a Sagrado",
+        "status": "immune"
+      },
+      "ice": {
+        "percent": 0,
+        "label": "Imune a Gelo",
+        "status": "immune"
       },
       "healing": {
         "percent": 100,
@@ -47042,11 +49420,11 @@
       "experienceWithBonus": 13500,
       "bestiaryDifficulty": "Desafiador",
       "bestiaryKillsToUnlock": 2500,
-      "occurrence": null,
-      "speed": null,
+      "occurrence": "Comum",
+      "speed": 190,
       "charms": 50,
-      "armor": null,
-      "mitigation": null
+      "armor": 120,
+      "mitigation": 4.39
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/roaming_dread.gif",
     "imageFileName": "Roaming-Dread.gif",
@@ -48737,6 +51115,79 @@
       {
         "element": "earth",
         "amount": 20
+      }
+    ]
+  },
+  {
+    "name": "Sea Captain",
+    "url": "https://www.tibiawiki.com.br/wiki/Sea_Captain",
+    "types": [
+      "Humanos"
+    ],
+    "stats": {
+      "hitpoints": 190,
+      "experience": 280,
+      "experienceWithBonus": 420,
+      "bestiaryDifficulty": "Fácil",
+      "bestiaryKillsToUnlock": 500,
+      "occurrence": "Raro",
+      "speed": 92,
+      "charms": 15,
+      "armor": 4,
+      "mitigation": 0.24
+    },
+    "imageUrl": "https://cdn.rubinottools.com/monsters/Sea-Captain.gif",
+    "imageFileName": "Sea-Captain.gif",
+    "elements": {
+      "physical": {
+        "percent": 95,
+        "label": "Forte a Físico",
+        "status": "strong"
+      },
+      "earth": {
+        "percent": 100,
+        "label": "Neutro a Terra",
+        "status": "neutral"
+      },
+      "fire": {
+        "percent": 100,
+        "label": "Neutro a Fogo",
+        "status": "neutral"
+      },
+      "death": {
+        "percent": 100,
+        "label": "Neutro a Morte",
+        "status": "neutral"
+      },
+      "energy": {
+        "percent": 105,
+        "label": "Fraco a Energia",
+        "status": "weak"
+      },
+      "holy": {
+        "percent": 95,
+        "label": "Forte a Sagrado",
+        "status": "strong"
+      },
+      "ice": {
+        "percent": 95,
+        "label": "Forte a Gelo",
+        "status": "strong"
+      },
+      "healing": {
+        "percent": 100,
+        "label": "Neutro a Cura",
+        "status": "neutral"
+      }
+    },
+    "damageDealt": [
+      {
+        "element": "physical",
+        "amount": 65
+      },
+      {
+        "element": "ice",
+        "amount": 9
       }
     ]
   },
@@ -57979,14 +60430,14 @@
     ],
     "stats": {
       "hitpoints": 2,
-      "experience": null,
-      "experienceWithBonus": null,
+      "experience": 0,
+      "experienceWithBonus": 0,
       "bestiaryDifficulty": "Inofensivo",
       "bestiaryKillsToUnlock": 25,
       "occurrence": "Comum",
       "speed": 160,
       "charms": 1,
-      "armor": null,
+      "armor": 0,
       "mitigation": 0.36
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/wafer_paper_butterfly.gif",
@@ -58183,12 +60634,12 @@
       "experience": 18000,
       "experienceWithBonus": 27000,
       "bestiaryDifficulty": "Desafiador",
-      "bestiaryKillsToUnlock": null,
-      "occurrence": null,
-      "speed": null,
+      "bestiaryKillsToUnlock": 5000,
+      "occurrence": "Comum",
+      "speed": 225,
       "charms": 100,
-      "armor": null,
-      "mitigation": null
+      "armor": 120,
+      "mitigation": 4.39
     },
     "imageUrl": "https://tibiopedia.pl/images/static/monsters/walking_dread.gif",
     "imageFileName": "Walking-Dread.gif",
@@ -60037,8 +62488,8 @@
     ],
     "stats": {
       "hitpoints": 195,
-      "experience": null,
-      "experienceWithBonus": null,
+      "experience": 0,
+      "experienceWithBonus": 0,
       "bestiaryDifficulty": "Trivial",
       "bestiaryKillsToUnlock": 250,
       "occurrence": "Raro",
