@@ -2031,12 +2031,32 @@
                 "totalSpotCount": 67,
                 "bestSpotSpawns": 22,
                 "bestDropsPerHour": 0.43999999999999995
+            },
+            {
+                "id": "75b75c07-b530-4a0f-b228-ce4279e036d3",
+                "name": "Omega Bulwark",
+                "slug": "Omega-Bulwark",
+                "image": "{{URL}}/monsters/Omega-Bulwark.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 145,
+                "bestSpotSpawns": 100,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 364,
-        "farmableCount": 12
+        "farmableCount": 13
     },
     {
         "item": {
@@ -3655,12 +3675,29 @@
                 "totalSpotCount": 13,
                 "bestSpotSpawns": 13,
                 "bestDropsPerHour": 0.26
+            },
+            {
+                "id": "9fee57a7-6dfd-47a9-a12f-dcfd85053641",
+                "name": "Moonspawn Blightspitter",
+                "slug": "Moonspawn-Blightspitter",
+                "image": "{{URL}}/monsters/Moonspawn-Blightspitter.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 19,
+                "bestSpotSpawns": 19,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 360,
-        "farmableCount": 29
+        "farmableCount": 30
     },
     {
         "item": {
@@ -4320,12 +4357,29 @@
                 "totalSpotCount": 0,
                 "bestSpotSpawns": 0,
                 "bestDropsPerHour": 0
+            },
+            {
+                "id": "9fee57a7-6dfd-47a9-a12f-dcfd85053641",
+                "name": "Moonspawn Blightspitter",
+                "slug": "Moonspawn-Blightspitter",
+                "image": "{{URL}}/monsters/Moonspawn-Blightspitter.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 19,
+                "bestSpotSpawns": 19,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 360,
-        "farmableCount": 16
+        "farmableCount": 17
     },
     {
         "item": {
@@ -5791,12 +5845,46 @@
                 "totalSpotCount": 25,
                 "bestSpotSpawns": 19,
                 "bestDropsPerHour": 19
+            },
+            {
+                "id": "ac1eabd9-8d96-4440-b66c-912e507d1478",
+                "name": "Flickering Spirit Elemental",
+                "slug": "Flickering-Spirit-Elemental",
+                "image": "{{URL}}/monsters/Flickering-Spirit-Elemental.gif",
+                "difficulty": null,
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 46,
+                "bestSpotSpawns": 30,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "244acdef-c33f-4e65-b31b-f78a4e12d8e2",
+                "name": "Psychic Spirit Elemental",
+                "slug": "Psychic-Spirit-Elemental",
+                "image": "{{URL}}/monsters/Psychic-Spirit-Elemental.gif",
+                "difficulty": null,
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 29,
+                "bestSpotSpawns": 18,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 268,
-        "farmableCount": 2
+        "farmableCount": 4
     },
     {
         "item": {
@@ -6621,12 +6709,32 @@
                 "totalSpotCount": 1,
                 "bestSpotSpawns": 1,
                 "bestDropsPerHour": 0
+            },
+            {
+                "id": "c6fbd7c8-3fb4-4006-90c1-126c89c7e776",
+                "name": "Giant Rat",
+                "slug": "Giant-Rat",
+                "image": "{{URL}}/monsters/Giant-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 198,
+                "bestSpotSpawns": 188,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 252.00000000000003,
-        "farmableCount": 19
+        "farmableCount": 20
     },
     {
         "item": {
@@ -11254,12 +11362,72 @@
                 "totalSpotCount": 44,
                 "bestSpotSpawns": 32,
                 "bestDropsPerHour": 6.4
+            },
+            {
+                "id": "75b75c07-b530-4a0f-b228-ce4279e036d3",
+                "name": "Omega Bulwark",
+                "slug": "Omega-Bulwark",
+                "image": "{{URL}}/monsters/Omega-Bulwark.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 145,
+                "bestSpotSpawns": 100,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "9a8faf84-1602-415f-a1e1-f65fad69b281",
+                "name": "Omega Battler",
+                "slug": "Omega-Battler",
+                "image": "{{URL}}/monsters/Omega-Battler.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 161,
+                "bestSpotSpawns": 99,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "293e92e6-2cf1-4561-8ea2-d825d08fc0e2",
+                "name": "Omega Bastion",
+                "slug": "Omega-Bastion",
+                "image": "{{URL}}/monsters/Omega-Bastion.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 150,
+                "bestSpotSpawns": 97,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
         "bestEffectiveness": 116.00000000000001,
-        "farmableCount": 6
+        "farmableCount": 9
     },
     {
         "item": {
@@ -16993,12 +17161,29 @@
                 "totalSpotCount": 161,
                 "bestSpotSpawns": 38,
                 "bestDropsPerHour": 0.76
+            },
+            {
+                "id": "e17da06d-cdbb-492e-a18f-17dbf8ebad34",
+                "name": "Greater Greed",
+                "slug": "Greater-Greed",
+                "image": "{{URL}}/monsters/Greater-Greed.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 14,
+                "bestSpotSpawns": 14,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 64,
-        "farmableCount": 13
+        "farmableCount": 14
     },
     {
         "item": {
@@ -17720,12 +17905,29 @@
                 "totalSpotCount": 1,
                 "bestSpotSpawns": 1,
                 "bestDropsPerHour": 0
+            },
+            {
+                "id": "f6fd5322-56f3-41f1-8464-c23ba370958a",
+                "name": "Moonstone Overseer",
+                "slug": "Moonstone-Overseer",
+                "image": "{{URL}}/monsters/Moonstone-Overseer.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 54,
+                "bestSpotSpawns": 54,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
         "bestEffectiveness": 63.00000000000001,
-        "farmableCount": 18
+        "farmableCount": 19
     },
     {
         "item": {
@@ -18567,12 +18769,29 @@
                 "totalSpotCount": 1,
                 "bestSpotSpawns": 1,
                 "bestDropsPerHour": 0
+            },
+            {
+                "id": "ba101029-b247-4b7a-886e-e985d8128312",
+                "name": "Greed Elemental",
+                "slug": "Greed-Elemental",
+                "image": "{{URL}}/monsters/Greed-Elemental.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 37,
+                "bestSpotSpawns": 37,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
         "bestEffectiveness": 59,
-        "farmableCount": 6
+        "farmableCount": 7
     },
     {
         "item": {
@@ -19731,6 +19950,26 @@
                 "bestDropsPerHour": 7.6
             },
             {
+                "id": "8acbdf0c-0d65-4325-b223-099f0471a335",
+                "name": "Honour Guard",
+                "slug": "Honour-Guard",
+                "image": "{{URL}}/monsters/Honour-Guard.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 51,
+                "bestSpotSpawns": 30,
+                "bestDropsPerHour": 6
+            },
+            {
                 "id": "296cdacd-00c9-4b39-963f-9d8fa1b12476",
                 "name": "Salamander",
                 "slug": "Salamander",
@@ -19808,7 +20047,7 @@
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 56.00000000000001,
-        "farmableCount": 12
+        "farmableCount": 13
     },
     {
         "item": {
@@ -20047,12 +20286,32 @@
                 "totalSpotCount": 40,
                 "bestSpotSpawns": 14,
                 "bestDropsPerHour": 14.000000000000002
+            },
+            {
+                "id": "90c77766-8f6b-41b7-a208-3cab51af52e4",
+                "name": "Arctic Faun",
+                "slug": "Arctic-Faun",
+                "image": "{{URL}}/monsters/Arctic-Faun.gif",
+                "difficulty": "Medium",
+                "deliveryTaskType": [
+                    "Adept",
+                    "Expert"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 9,
+                "bestSpotSpawns": 9,
+                "bestDropsPerHour": 9
             }
         ],
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 55,
-        "farmableCount": 5
+        "farmableCount": 6
     },
     {
         "item": {
@@ -23530,12 +23789,32 @@
                 "totalSpotCount": 1,
                 "bestSpotSpawns": 1,
                 "bestDropsPerHour": 0
+            },
+            {
+                "id": "75b75c07-b530-4a0f-b228-ce4279e036d3",
+                "name": "Omega Bulwark",
+                "slug": "Omega-Bulwark",
+                "image": "{{URL}}/monsters/Omega-Bulwark.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 145,
+                "bestSpotSpawns": 100,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
         "bestEffectiveness": 38,
-        "farmableCount": 17
+        "farmableCount": 18
     },
     {
         "item": {
@@ -24374,6 +24653,26 @@
                 "bestDropsPerHour": 0.64
             },
             {
+                "id": "b60d2cab-766c-46cd-9a4d-2f8ee9cf96fa",
+                "name": "Cinder Wyrmling",
+                "slug": "Cinder-Wyrmling",
+                "image": "{{URL}}/monsters/Cinder-Wyrmling.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 60,
+                "bestSpotSpawns": 32,
+                "bestDropsPerHour": 0.64
+            },
+            {
                 "id": "97c884cb-af50-47a0-a970-1ab5da2ee6cc",
                 "name": "Bragrumol",
                 "slug": "Bragrumol",
@@ -24389,12 +24688,52 @@
                 "totalSpotCount": 1,
                 "bestSpotSpawns": 1,
                 "bestDropsPerHour": 0
+            },
+            {
+                "id": "9a8faf84-1602-415f-a1e1-f65fad69b281",
+                "name": "Omega Battler",
+                "slug": "Omega-Battler",
+                "image": "{{URL}}/monsters/Omega-Battler.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 161,
+                "bestSpotSpawns": 99,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "293e92e6-2cf1-4561-8ea2-d825d08fc0e2",
+                "name": "Omega Bastion",
+                "slug": "Omega-Bastion",
+                "image": "{{URL}}/monsters/Omega-Bastion.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 150,
+                "bestSpotSpawns": 97,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
         "bestEffectiveness": 38,
-        "farmableCount": 20
+        "farmableCount": 23
     },
     {
         "item": {
@@ -25032,6 +25371,26 @@
                 "bestDropsPerHour": 1.6
             },
             {
+                "id": "90c77766-8f6b-41b7-a208-3cab51af52e4",
+                "name": "Arctic Faun",
+                "slug": "Arctic-Faun",
+                "image": "{{URL}}/monsters/Arctic-Faun.gif",
+                "difficulty": "Medium",
+                "deliveryTaskType": [
+                    "Adept",
+                    "Expert"
+                ],
+                "boss": false,
+                "lootRate": "Rare",
+                "lootRateOrder": 4,
+                "dropChance": 0.005,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 9,
+                "bestSpotSpawns": 9,
+                "bestDropsPerHour": 0.9
+            },
+            {
                 "id": "c315aa2b-7d5a-4ed6-b324-1ba864317051",
                 "name": "Guard Captain Quaid",
                 "slug": "Guard-Captain-Quaid",
@@ -25052,7 +25411,7 @@
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 36,
-        "farmableCount": 13
+        "farmableCount": 14
     },
     {
         "item": {
@@ -28873,6 +29232,23 @@
                 "bestDropsPerHour": 0.45999999999999996
             },
             {
+                "id": "d910d3d3-72a3-4e58-9486-28913d442186",
+                "name": "Albino Dragon",
+                "slug": "Albino-Dragon",
+                "image": "{{URL}}/monsters/Albino-Dragon.gif",
+                "difficulty": "Medium",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Rare",
+                "lootRateOrder": 4,
+                "dropChance": 0.005,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 5,
+                "bestSpotSpawns": 1,
+                "bestDropsPerHour": 0.1
+            },
+            {
                 "id": "e102c5e5-2201-47e1-b77a-2baff6b08df0",
                 "name": "Ushuriel",
                 "slug": "Ushuriel",
@@ -28893,7 +29269,7 @@
         "bestDropRate": "Common",
         "bestDropRateOrder": 1,
         "bestEffectiveness": 24.000000000000004,
-        "farmableCount": 11
+        "farmableCount": 12
     },
     {
         "item": {
@@ -29270,6 +29646,26 @@
                 "bestDropsPerHour": 0.9199999999999999
             },
             {
+                "id": "51b70c0c-cda2-441b-87f6-27071afd9c69",
+                "name": "Mitmah Scout",
+                "slug": "Mitmah-Scout",
+                "image": "{{URL}}/monsters/Mitmah-Scout.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 24,
+                "bestSpotSpawns": 24,
+                "bestDropsPerHour": 0.48
+            },
+            {
                 "id": "a74b8977-47c8-4e9a-9851-fb0a2a8ebd0f",
                 "name": "Deepling Tyrant",
                 "slug": "Deepling-Tyrant",
@@ -29308,12 +29704,29 @@
                 "totalSpotCount": 2,
                 "bestSpotSpawns": 2,
                 "bestDropsPerHour": 0.04
+            },
+            {
+                "id": "9613fb5d-4d10-4e15-92db-38704df9bef9",
+                "name": "Greedweaver",
+                "slug": "Greedweaver",
+                "image": "{{URL}}/monsters/Greedweaver.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 28,
+                "bestSpotSpawns": 28,
+                "bestDropsPerHour": 0
             }
         ],
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
         "bestEffectiveness": 23.4,
-        "farmableCount": 15
+        "farmableCount": 17
     },
     {
         "item": {
@@ -30204,6 +30617,26 @@
                 "bestDropsPerHour": 14.000000000000002
             },
             {
+                "id": "90c77766-8f6b-41b7-a208-3cab51af52e4",
+                "name": "Arctic Faun",
+                "slug": "Arctic-Faun",
+                "image": "{{URL}}/monsters/Arctic-Faun.gif",
+                "difficulty": "Medium",
+                "deliveryTaskType": [
+                    "Adept",
+                    "Expert"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 9,
+                "bestSpotSpawns": 9,
+                "bestDropsPerHour": 9
+            },
+            {
                 "id": "83e832ad-7010-4ac1-9d12-6b6ab25c4859",
                 "name": "Nymph",
                 "slug": "Nymph",
@@ -30227,7 +30660,7 @@
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
         "bestEffectiveness": 21,
-        "farmableCount": 3
+        "farmableCount": 4
     },
     {
         "item": {
@@ -34601,6 +35034,25 @@
                 "bestDropsPerHour": 1.12
             },
             {
+                "id": "33aac8ea-e109-4992-9bb5-a036fb4ae827",
+                "name": "Walking Dread",
+                "slug": "Walking-Dread",
+                "image": "{{URL}}/monsters/Walking-Dread.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": [
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 80,
+                "bestSpotSpawns": 49,
+                "bestDropsPerHour": 0.98
+            },
+            {
                 "id": "92b9026e-39ef-44ca-9c91-90b28c656361",
                 "name": "Werewolf",
                 "slug": "Werewolf",
@@ -34641,7 +35093,7 @@
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
         "bestEffectiveness": 12,
-        "farmableCount": 10
+        "farmableCount": 11
     },
     {
         "item": {
@@ -34834,6 +35286,26 @@
                 "bestDropsPerHour": 1.7999999999999998
             },
             {
+                "id": "b60d2cab-766c-46cd-9a4d-2f8ee9cf96fa",
+                "name": "Cinder Wyrmling",
+                "slug": "Cinder-Wyrmling",
+                "image": "{{URL}}/monsters/Cinder-Wyrmling.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 60,
+                "bestSpotSpawns": 32,
+                "bestDropsPerHour": 0.64
+            },
+            {
                 "id": "7d3510ad-d168-413e-83d3-46907352525a",
                 "name": "Insane Siren",
                 "slug": "Insane-Siren",
@@ -34934,7 +35406,7 @@
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
         "bestEffectiveness": 11.799999999999999,
-        "farmableCount": 13
+        "farmableCount": 14
     },
     {
         "item": {
@@ -35123,6 +35595,26 @@
                 "bestDropsPerHour": 0.66
             },
             {
+                "id": "c53ea97e-7323-4f05-9da1-64d967932ae2",
+                "name": "Cyclursus",
+                "slug": "Cyclursus",
+                "image": "{{URL}}/monsters/Cyclursus.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 29,
+                "bestSpotSpawns": 24,
+                "bestDropsPerHour": 0.48
+            },
+            {
                 "id": "41762049-c0d5-4c5e-8e51-2fa24dec3dbd",
                 "name": "Orewalker",
                 "slug": "Orewalker",
@@ -35179,10 +35671,10 @@
                 "bestDropsPerHour": 0
             }
         ],
-        "bestDropRate": "Rare",
-        "bestDropRateOrder": 4,
+        "bestDropRate": "Semi-rare",
+        "bestDropRateOrder": 3,
         "bestEffectiveness": 11.7,
-        "farmableCount": 11
+        "farmableCount": 12
     },
     {
         "item": {
@@ -35334,6 +35826,26 @@
                 "bestDropsPerHour": 0.28
             },
             {
+                "id": "90c77766-8f6b-41b7-a208-3cab51af52e4",
+                "name": "Arctic Faun",
+                "slug": "Arctic-Faun",
+                "image": "{{URL}}/monsters/Arctic-Faun.gif",
+                "difficulty": "Medium",
+                "deliveryTaskType": [
+                    "Adept",
+                    "Expert"
+                ],
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 9,
+                "bestSpotSpawns": 9,
+                "bestDropsPerHour": 0.18
+            },
+            {
                 "id": "de872722-d323-4b91-b1a9-4bf5faad3f72",
                 "name": "Raubritter Chastener",
                 "slug": "Raubritter-Chastener",
@@ -35357,7 +35869,7 @@
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
         "bestEffectiveness": 11.6,
-        "farmableCount": 8
+        "farmableCount": 9
     },
     {
         "item": {
@@ -37579,6 +38091,23 @@
                 "bestDropsPerHour": 0.64
             },
             {
+                "id": "d910d3d3-72a3-4e58-9486-28913d442186",
+                "name": "Albino Dragon",
+                "slug": "Albino-Dragon",
+                "image": "{{URL}}/monsters/Albino-Dragon.gif",
+                "difficulty": "Medium",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Very rare",
+                "lootRateOrder": 5,
+                "dropChance": 0.001,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 5,
+                "bestSpotSpawns": 1,
+                "bestDropsPerHour": 0.02
+            },
+            {
                 "id": "e102c5e5-2201-47e1-b77a-2baff6b08df0",
                 "name": "Ushuriel",
                 "slug": "Ushuriel",
@@ -37599,7 +38128,7 @@
         "bestDropRate": "Rare",
         "bestDropRateOrder": 4,
         "bestEffectiveness": 6.5,
-        "farmableCount": 5
+        "farmableCount": 6
     },
     {
         "item": {
@@ -37744,6 +38273,26 @@
         },
         "monsters": [
             {
+                "id": "3f23e334-2e29-484f-b32b-3fb215a18e8a",
+                "name": "Crypt Defiler",
+                "slug": "Crypt-Defiler",
+                "image": "{{URL}}/monsters/Crypt-Defiler.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 49,
+                "bestSpotSpawns": 40,
+                "bestDropsPerHour": 8
+            },
+            {
                 "id": "ef9a54a0-4aa1-4b8a-976e-8a532393db73",
                 "name": "Blue Djinn",
                 "slug": "Blue-Djinn",
@@ -37806,8 +38355,8 @@
         ],
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
-        "bestEffectiveness": 6,
-        "farmableCount": 3
+        "bestEffectiveness": 8,
+        "farmableCount": 4
     },
     {
         "item": {
@@ -37928,6 +38477,26 @@
         },
         "monsters": [
             {
+                "id": "b60d2cab-766c-46cd-9a4d-2f8ee9cf96fa",
+                "name": "Cinder Wyrmling",
+                "slug": "Cinder-Wyrmling",
+                "image": "{{URL}}/monsters/Cinder-Wyrmling.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 60,
+                "bestSpotSpawns": 32,
+                "bestDropsPerHour": 6.4
+            },
+            {
                 "id": "4722fdd9-dac3-4d48-b1ec-91893a51750d",
                 "name": "Bramble Wyrmling",
                 "slug": "Bramble-Wyrmling",
@@ -37950,8 +38519,8 @@
         ],
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
-        "bestEffectiveness": 5.4,
-        "farmableCount": 1
+        "bestEffectiveness": 6.4,
+        "farmableCount": 2
     },
     {
         "item": {
@@ -38870,7 +39439,7 @@
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
-        "bestEffectiveness": 0,
+        "bestEffectiveness": 24,
         "farmableCount": 1
     },
     {
@@ -38941,9 +39510,9 @@
                 "bestDropsPerHour": 0
             }
         ],
-        "bestDropRate": "Rare",
-        "bestDropRateOrder": 4,
-        "bestEffectiveness": 0,
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 24,
         "farmableCount": 3
     },
     {
@@ -39112,9 +39681,9 @@
                 "bestDropsPerHour": 0
             }
         ],
-        "bestDropRate": "Semi-rare",
-        "bestDropRateOrder": 3,
-        "bestEffectiveness": 0,
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 24,
         "farmableCount": 8
     },
     {
@@ -39184,7 +39753,7 @@
         ],
         "bestDropRate": "Semi-rare",
         "bestDropRateOrder": 3,
-        "bestEffectiveness": 0,
+        "bestEffectiveness": 12.6,
         "farmableCount": 1
     },
     {
@@ -39295,7 +39864,7 @@
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
-        "bestEffectiveness": 0,
+        "bestEffectiveness": 27,
         "farmableCount": 2
     },
     {
@@ -39438,9 +40007,9 @@
                 "bestDropsPerHour": 0
             }
         ],
-        "bestDropRate": "Semi-rare",
-        "bestDropRateOrder": 3,
-        "bestEffectiveness": 0,
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 24,
         "farmableCount": 2
     },
     {
@@ -39571,9 +40140,9 @@
                 "bestDropsPerHour": 0
             }
         ],
-        "bestDropRate": "Semi-rare",
-        "bestDropRateOrder": 3,
-        "bestEffectiveness": 0,
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 24,
         "farmableCount": 6
     },
     {
@@ -39645,7 +40214,7 @@
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
-        "bestEffectiveness": 0,
+        "bestEffectiveness": 18,
         "farmableCount": 1
     },
     {
@@ -40037,7 +40606,1152 @@
         ],
         "bestDropRate": "Uncommon",
         "bestDropRateOrder": 2,
-        "bestEffectiveness": 0,
+        "bestEffectiveness": 32,
         "farmableCount": 5
+    },
+    {
+        "item": {
+            "id": "7d86e1d1-b6f3-4558-b81f-1accad1be53f",
+            "name": "Infernoid Ember",
+            "slug": "Infernoid-Ember",
+            "image": "{{URL}}/items/Infernoid-Ember.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "f0850beb-76ff-49d9-9091-093b82b20893",
+                "name": "Infernoid Blob",
+                "slug": "Infernoid-Blob",
+                "image": "{{URL}}/monsters/Infernoid-Blob.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 21,
+                "bestSpotSpawns": 17,
+                "bestDropsPerHour": 17
+            },
+            {
+                "id": "0ba59755-2dba-4af2-8464-bd5fac8aa05c",
+                "name": "Infernoid Hound",
+                "slug": "Infernoid-Hound",
+                "image": "{{URL}}/monsters/Infernoid-Hound.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 17,
+                "bestSpotSpawns": 13,
+                "bestDropsPerHour": 13
+            },
+            {
+                "id": "d212af7a-1162-4923-8bf7-bfdd727b2623",
+                "name": "Infernoid Spiritual",
+                "slug": "Infernoid-Spiritual",
+                "image": "{{URL}}/monsters/Infernoid-Spiritual.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 8,
+                "bestSpotSpawns": 8,
+                "bestDropsPerHour": 8
+            },
+            {
+                "id": "d6898a39-2a23-4914-9eb4-98a41e7e454f",
+                "name": "Infernoid Soul",
+                "slug": "Infernoid-Soul",
+                "image": "{{URL}}/monsters/Infernoid-Soul.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 11,
+                "bestSpotSpawns": 7,
+                "bestDropsPerHour": 7
+            }
+        ],
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 17,
+        "farmableCount": 4
+    },
+    {
+        "item": {
+            "id": "03e2eff3-494c-4693-a2e8-e0cb336d1102",
+            "name": "Lizard Tail",
+            "slug": "Lizard-Tail",
+            "image": "{{URL}}/items/Lizard-Tail.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "2a3a77bf-1c9b-4dba-a241-1d4af8a50077",
+                "name": "Lizard Swordmaster",
+                "slug": "Lizard-Swordmaster",
+                "image": "{{URL}}/monsters/Lizard-Swordmaster.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 11,
+                "bestSpotSpawns": 11,
+                "bestDropsPerHour": 11
+            },
+            {
+                "id": "051f7a15-8804-4613-a1f8-f4852fb9617a",
+                "name": "Lizard Executioner",
+                "slug": "Lizard-Executioner",
+                "image": "{{URL}}/monsters/Lizard-Executioner.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 7,
+                "bestSpotSpawns": 7,
+                "bestDropsPerHour": 7
+            },
+            {
+                "id": "1ab18b84-5fe1-471e-80e9-d938edcb8fbb",
+                "name": "Lizard Henchman",
+                "slug": "Lizard-Henchman",
+                "image": "{{URL}}/monsters/Lizard-Henchman.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 23,
+                "bestSpotSpawns": 23,
+                "bestDropsPerHour": 4.6
+            },
+            {
+                "id": "1360e202-e561-4205-9ae1-074c255c79c5",
+                "name": "Lizard Magician",
+                "slug": "Lizard-Magician",
+                "image": "{{URL}}/monsters/Lizard-Magician.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 16,
+                "bestSpotSpawns": 16,
+                "bestDropsPerHour": 3.2
+            }
+        ],
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 11,
+        "farmableCount": 4
+    },
+    {
+        "item": {
+            "id": "6a599c2b-acc6-4209-a802-6a4f2ec6b9df",
+            "name": "Gold Tooth",
+            "slug": "Gold-Tooth",
+            "image": "{{URL}}/items/Gold-Tooth.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "b3382b10-ca23-4ad3-b850-4e356874edae",
+                "name": "Pirate Cook",
+                "slug": "Pirate-Cook",
+                "image": "{{URL}}/monsters/Pirate-Cook.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 22,
+                "bestSpotSpawns": 9,
+                "bestDropsPerHour": 9
+            },
+            {
+                "id": "7ff93ab7-69dd-4a67-a457-1bd7622298e1",
+                "name": "Pirate Quartermaster",
+                "slug": "Pirate-Quartermaster",
+                "image": "{{URL}}/monsters/Pirate-Quartermaster.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 17,
+                "bestSpotSpawns": 9,
+                "bestDropsPerHour": 9
+            },
+            {
+                "id": "11432166-d0c1-4512-8641-cbbe545c3a94",
+                "name": "Sea Captain",
+                "slug": "Sea-Captain",
+                "image": "{{URL}}/monsters/Sea-Captain.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Uncommon",
+                "lootRateOrder": 2,
+                "dropChance": 0.05,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 6,
+                "bestSpotSpawns": 5,
+                "bestDropsPerHour": 5
+            },
+            {
+                "id": "2f185cf3-8f31-4628-a36b-5e125443610f",
+                "name": "Pirate Gunner",
+                "slug": "Pirate-Gunner",
+                "image": "{{URL}}/monsters/Pirate-Gunner.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 25,
+                "bestSpotSpawns": 11,
+                "bestDropsPerHour": 2.2
+            },
+            {
+                "id": "6b158487-1cbb-4f8b-9426-5a5c020e76df",
+                "name": "Pirate Navigator",
+                "slug": "Pirate-Navigator",
+                "image": "{{URL}}/monsters/Pirate-Navigator.gif",
+                "difficulty": "Easy",
+                "deliveryTaskType": [
+                    "Beginner",
+                    "Adept"
+                ],
+                "boss": false,
+                "lootRate": "Semi-rare",
+                "lootRateOrder": 3,
+                "dropChance": 0.01,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 29,
+                "bestSpotSpawns": 11,
+                "bestDropsPerHour": 2.2
+            }
+        ],
+        "bestDropRate": "Uncommon",
+        "bestDropRateOrder": 2,
+        "bestEffectiveness": 9,
+        "farmableCount": 5
+    },
+    {
+        "item": {
+            "id": "dceb2255-ed59-4c6a-9757-eeedadb55d39",
+            "name": "Rat Family Painting",
+            "slug": "Rat-Family-Painting",
+            "image": "{{URL}}/items/Rat-Family-Painting.gif",
+            "minAmount": 5,
+            "maxAmount": 10
+        },
+        "monsters": [
+            {
+                "id": "c6fbd7c8-3fb4-4006-90c1-126c89c7e776",
+                "name": "Giant Rat",
+                "slug": "Giant-Rat",
+                "image": "{{URL}}/monsters/Giant-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 198,
+                "bestSpotSpawns": 188,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "9ce48231-066c-46f3-b8dd-31000e9a162b",
+            "name": "Rat Tail",
+            "slug": "Rat-Tail",
+            "image": "{{URL}}/items/Rat-Tail.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "c6fbd7c8-3fb4-4006-90c1-126c89c7e776",
+                "name": "Giant Rat",
+                "slug": "Giant-Rat",
+                "image": "{{URL}}/monsters/Giant-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 198,
+                "bestSpotSpawns": 188,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "e1320483-8d78-429b-9d66-8a67c6ffff4b",
+                "name": "Greedcarrier Rat",
+                "slug": "Greedcarrier-Rat",
+                "image": "{{URL}}/monsters/Greedcarrier-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 95,
+                "bestSpotSpawns": 94,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 2
+    },
+    {
+        "item": {
+            "id": "faeec58d-a730-4183-b78e-a8ce2566f59a",
+            "name": "Rat Teeth",
+            "slug": "Rat-Teeth",
+            "image": "{{URL}}/items/Rat-Teeth.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "c6fbd7c8-3fb4-4006-90c1-126c89c7e776",
+                "name": "Giant Rat",
+                "slug": "Giant-Rat",
+                "image": "{{URL}}/monsters/Giant-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 198,
+                "bestSpotSpawns": 188,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "e1320483-8d78-429b-9d66-8a67c6ffff4b",
+                "name": "Greedcarrier Rat",
+                "slug": "Greedcarrier-Rat",
+                "image": "{{URL}}/monsters/Greedcarrier-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 95,
+                "bestSpotSpawns": 94,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "37d8ac50-e693-4d4f-9bc6-5257480c0b1b",
+                "name": "Hoarder Rat",
+                "slug": "Hoarder-Rat",
+                "image": "{{URL}}/monsters/Hoarder-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 49,
+                "bestSpotSpawns": 41,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 3
+    },
+    {
+        "item": {
+            "id": "f9bd4eec-628e-489b-a53f-d5b29d2f544a",
+            "name": "Ceremonial Bowl",
+            "slug": "Ceremonial-Bowl",
+            "image": "{{URL}}/items/Ceremonial-Bowl.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "e89d46d6-5586-4cdc-b803-88b5a780a5a0",
+                "name": "Radiant Templar",
+                "slug": "Radiant-Templar",
+                "image": "{{URL}}/monsters/Radiant-Templar.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 111,
+                "bestSpotSpawns": 111,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "2ea5398d-2923-4aae-8d20-a73c34b8b7c2",
+            "name": "Tatty Robe",
+            "slug": "Tatty-Robe",
+            "image": "{{URL}}/items/Tatty-Robe.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "713cabc3-5f40-4695-84f0-2e30e36cf12d",
+                "name": "Radiant Warden",
+                "slug": "Radiant-Warden",
+                "image": "{{URL}}/monsters/Radiant-Warden.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 103,
+                "bestSpotSpawns": 103,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "9d5a2734-c282-46b6-9e6b-64023784c622",
+            "name": "Piece of Red Gullet Metal",
+            "slug": "Piece-Of-Red-Gullet-Metal",
+            "image": "{{URL}}/items/Piece-Of-Red-Gullet-Metal.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "75b75c07-b530-4a0f-b228-ce4279e036d3",
+                "name": "Omega Bulwark",
+                "slug": "Omega-Bulwark",
+                "image": "{{URL}}/monsters/Omega-Bulwark.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 145,
+                "bestSpotSpawns": 100,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "9a8faf84-1602-415f-a1e1-f65fad69b281",
+                "name": "Omega Battler",
+                "slug": "Omega-Battler",
+                "image": "{{URL}}/monsters/Omega-Battler.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 161,
+                "bestSpotSpawns": 99,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "293e92e6-2cf1-4561-8ea2-d825d08fc0e2",
+                "name": "Omega Bastion",
+                "slug": "Omega-Bastion",
+                "image": "{{URL}}/monsters/Omega-Bastion.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 150,
+                "bestSpotSpawns": 97,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 3
+    },
+    {
+        "item": {
+            "id": "b1f8d125-f78b-40b5-b615-5a131dd4c79b",
+            "name": "Gullet Moonstone Splinter",
+            "slug": "Gullet-Moonstone-Splinter",
+            "image": "{{URL}}/items/Gullet-Moonstone-Splinter.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "9a8faf84-1602-415f-a1e1-f65fad69b281",
+                "name": "Omega Battler",
+                "slug": "Omega-Battler",
+                "image": "{{URL}}/monsters/Omega-Battler.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 161,
+                "bestSpotSpawns": 99,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "21d0b94e-796d-40da-8bc2-f1e6a559206c",
+            "name": "Golden Belt",
+            "slug": "Golden-Belt",
+            "image": "{{URL}}/items/Golden-Belt.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "6361a9ae-3e20-4084-89d8-785e2561bb7d",
+                "name": "Radiant Inquisitor",
+                "slug": "Radiant-Inquisitor",
+                "image": "{{URL}}/monsters/Radiant-Inquisitor.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 98,
+                "bestSpotSpawns": 98,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "bc1abe3c-677c-4457-8fab-bcd303073c0f",
+            "name": "Broken Gullet Lenses",
+            "slug": "Broken-Gullet-Lenses",
+            "image": "{{URL}}/items/Broken-Gullet-Lenses.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "293e92e6-2cf1-4561-8ea2-d825d08fc0e2",
+                "name": "Omega Bastion",
+                "slug": "Omega-Bastion",
+                "image": "{{URL}}/monsters/Omega-Bastion.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 150,
+                "bestSpotSpawns": 97,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "1f030505-6fcd-4439-a8b5-389efdc2328e",
+            "name": "Book of Faith",
+            "slug": "Book-Of-Faith",
+            "image": "{{URL}}/items/Book-Of-Faith.gif",
+            "minAmount": 10,
+            "maxAmount": 20
+        },
+        "monsters": [
+            {
+                "id": "f47ae819-006b-4866-b92e-9fc232d95280",
+                "name": "Radiant Acolyte",
+                "slug": "Radiant-Acolyte",
+                "image": "{{URL}}/monsters/Radiant-Acolyte.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 96,
+                "bestSpotSpawns": 96,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "ce69a888-3084-4aaa-a56a-e31c8e7bd7c1",
+            "name": "Rat Ears",
+            "slug": "Rat-Ears",
+            "image": "{{URL}}/items/Rat-Ears.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "e1320483-8d78-429b-9d66-8a67c6ffff4b",
+                "name": "Greedcarrier Rat",
+                "slug": "Greedcarrier-Rat",
+                "image": "{{URL}}/monsters/Greedcarrier-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 95,
+                "bestSpotSpawns": 94,
+                "bestDropsPerHour": 0
+            },
+            {
+                "id": "37d8ac50-e693-4d4f-9bc6-5257480c0b1b",
+                "name": "Hoarder Rat",
+                "slug": "Hoarder-Rat",
+                "image": "{{URL}}/monsters/Hoarder-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 49,
+                "bestSpotSpawns": 41,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 2
+    },
+    {
+        "item": {
+            "id": "04a7da65-06a3-4c2c-8f92-5dd9eb3d5350",
+            "name": "Loose Prayer Beads",
+            "slug": "Loose-Prayer-Beads",
+            "image": "{{URL}}/items/Loose-Prayer-Beads.gif",
+            "minAmount": 10,
+            "maxAmount": 20
+        },
+        "monsters": [
+            {
+                "id": "de8a12ee-98e1-484c-9342-1061f45f41f2",
+                "name": "Radiant Zealot",
+                "slug": "Radiant-Zealot",
+                "image": "{{URL}}/monsters/Radiant-Zealot.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 92,
+                "bestSpotSpawns": 92,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "c2376b99-a6bd-4839-ae21-3d771c941dde",
+            "name": "Broken Arrow",
+            "slug": "Broken-Arrow",
+            "image": "{{URL}}/items/Broken-Arrow.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "c3047b37-8637-404e-975e-873c93103102",
+                "name": "Radiant Paragon",
+                "slug": "Radiant-Paragon",
+                "image": "{{URL}}/monsters/Radiant-Paragon.gif",
+                "difficulty": "Challenging",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 85,
+                "bestSpotSpawns": 85,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "b9b73263-968e-42b8-9890-5bb428f953b0",
+            "name": "Hoarder Claw",
+            "slug": "Hoarder-Claw",
+            "image": "{{URL}}/items/Hoarder-Claw.gif",
+            "minAmount": 5,
+            "maxAmount": 10
+        },
+        "monsters": [
+            {
+                "id": "37d8ac50-e693-4d4f-9bc6-5257480c0b1b",
+                "name": "Hoarder Rat",
+                "slug": "Hoarder-Rat",
+                "image": "{{URL}}/monsters/Hoarder-Rat.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": [
+                    "Expert",
+                    "Master"
+                ],
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 49,
+                "bestSpotSpawns": 41,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "f304960e-53c0-42b6-9331-88a0d2788667",
+            "name": "Eye of Greed",
+            "slug": "Eye-Of-Greed",
+            "image": "{{URL}}/items/Eye-Of-Greed.gif",
+            "minAmount": 50,
+            "maxAmount": 100
+        },
+        "monsters": [
+            {
+                "id": "ba101029-b247-4b7a-886e-e985d8128312",
+                "name": "Greed Elemental",
+                "slug": "Greed-Elemental",
+                "image": "{{URL}}/monsters/Greed-Elemental.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 37,
+                "bestSpotSpawns": 37,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "06a55ee1-8c13-4520-bb79-df1f7dfd0d7f",
+            "name": "Miasmic Pustule",
+            "slug": "Miasmic-Pustule",
+            "image": "{{URL}}/items/Miasmic-Pustule.gif",
+            "minAmount": 100,
+            "maxAmount": 200
+        },
+        "monsters": [
+            {
+                "id": "ba101029-b247-4b7a-886e-e985d8128312",
+                "name": "Greed Elemental",
+                "slug": "Greed-Elemental",
+                "image": "{{URL}}/monsters/Greed-Elemental.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 37,
+                "bestSpotSpawns": 37,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "c691d402-dbe7-44a0-9ead-91c4fea8315a",
+            "name": "Almost a Treasure",
+            "slug": "Almost-A-Treasure",
+            "image": "{{URL}}/items/Almost-A-Treasure.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "9613fb5d-4d10-4e15-92db-38704df9bef9",
+                "name": "Greedweaver",
+                "slug": "Greedweaver",
+                "image": "{{URL}}/monsters/Greedweaver.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 28,
+                "bestSpotSpawns": 28,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "48b218cc-a750-48d3-89cd-396682bc1ec1",
+            "name": "Greed Gland",
+            "slug": "Greed-Gland",
+            "image": "{{URL}}/items/Greed-Gland.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "9613fb5d-4d10-4e15-92db-38704df9bef9",
+                "name": "Greedweaver",
+                "slug": "Greedweaver",
+                "image": "{{URL}}/monsters/Greedweaver.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 28,
+                "bestSpotSpawns": 28,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "15aa8ad5-12d5-4e1e-a6bb-44ec943ebf31",
+            "name": "Moonspawn Tentacle",
+            "slug": "Moonspawn-Tentacle",
+            "image": "{{URL}}/items/Moonspawn-Tentacle.gif",
+            "minAmount": 10,
+            "maxAmount": 20
+        },
+        "monsters": [
+            {
+                "id": "5ee06527-5a84-42dc-bc96-dee2c5051729",
+                "name": "Moonspawn Oozecrown",
+                "slug": "Moonspawn-Oozecrown",
+                "image": "{{URL}}/monsters/Moonspawn-Oozecrown.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 21,
+                "bestSpotSpawns": 21,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "f45d35dc-7be8-4ae4-bcb2-e9ba4d9b2a2b",
+            "name": "Moonspawn Headpiece",
+            "slug": "Moonspawn-Headpiece",
+            "image": "{{URL}}/items/Moonspawn-Headpiece.gif",
+            "minAmount": 10,
+            "maxAmount": 20
+        },
+        "monsters": [
+            {
+                "id": "9fee57a7-6dfd-47a9-a12f-dcfd85053641",
+                "name": "Moonspawn Blightspitter",
+                "slug": "Moonspawn-Blightspitter",
+                "image": "{{URL}}/monsters/Moonspawn-Blightspitter.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 19,
+                "bestSpotSpawns": 19,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
+    },
+    {
+        "item": {
+            "id": "92d97951-bbe4-4485-a35b-75ef46771569",
+            "name": "Virulent Pustule",
+            "slug": "Virulent-Pustule",
+            "image": "{{URL}}/items/Virulent-Pustule.gif",
+            "minAmount": 25,
+            "maxAmount": 50
+        },
+        "monsters": [
+            {
+                "id": "e17da06d-cdbb-492e-a18f-17dbf8ebad34",
+                "name": "Greater Greed",
+                "slug": "Greater-Greed",
+                "image": "{{URL}}/monsters/Greater-Greed.gif",
+                "difficulty": "Hard",
+                "deliveryTaskType": null,
+                "boss": false,
+                "lootRate": "Unknown",
+                "lootRateOrder": 6,
+                "dropChance": 0,
+                "amount": 1,
+                "amountTo": null,
+                "totalSpotCount": 14,
+                "bestSpotSpawns": 14,
+                "bestDropsPerHour": 0
+            }
+        ],
+        "bestDropRate": "Unknown",
+        "bestDropRateOrder": 6,
+        "bestEffectiveness": 0,
+        "farmableCount": 1
     }
 ]
